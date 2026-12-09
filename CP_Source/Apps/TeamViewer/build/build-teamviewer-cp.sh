@@ -109,6 +109,9 @@ VERSION=$(grep Version control | cut -d " " -f 2)
 #echo "Version is: " ${VERSION}
 cd ..
 sed -i "/^version=/c version=\"${VERSION}\"" target/${CP}.inf
+if [ "${IGELOS_ID}" = "OS12" ]; then
+  sed -i "/^minfw=/c minfw=\"${OS12_CLEAN}\"" target/${CP}.inf
+fi
 #echo "${CP}.inf file is:"
 #cat target/${CP}.inf
 

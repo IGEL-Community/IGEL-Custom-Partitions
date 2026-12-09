@@ -2,6 +2,6 @@
 [PART]
 file="teamviewer.tar.bz2"
 version="X.X.X"
-size="400M"
+size="800M"
 name="teamviewer"
 minfw="11.08.200"
